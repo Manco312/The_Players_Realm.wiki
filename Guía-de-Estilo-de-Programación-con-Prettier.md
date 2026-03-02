@@ -1,5 +1,3 @@
-# Guía de Estilo de Programación con Prettier
-
 **Prettier** es una herramienta de formateo automático de código que nos permite mantener un estilo consistente en todo el proyecto **The Players Realm** (Frontend con Vue).
 
 Con Prettier aseguramos que todo el equipo escriba código con el mismo formato, evitando discusiones innecesarias sobre estilo y mejorando la legibilidad y mantenibilidad del proyecto.
