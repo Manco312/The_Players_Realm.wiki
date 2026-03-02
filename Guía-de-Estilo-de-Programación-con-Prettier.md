@@ -28,7 +28,7 @@ Crear un archivo `.prettierrc` en la raíz del proyecto:
 
 ```json
 {
-  "semi": false,
+  "semi": true,
   "singleQuote": true,
   "tabWidth": 2,
   "trailingComma": "es5",
@@ -41,7 +41,7 @@ Crear un archivo `.prettierrc` en la raíz del proyecto:
 
 ### Explicación de reglas clave
 
-* `"semi": false` → No usamos punto y coma al final de las líneas.
+* `"semi": true` → Usamos punto y coma al final de las líneas.
 * `"singleQuote": true` → Usamos comillas simples.
 * `"tabWidth": 2` → Indentación de 2 espacios.
 * `"trailingComma": "es5"` → Coma final en objetos y arrays multilínea.
