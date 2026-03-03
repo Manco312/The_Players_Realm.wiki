@@ -22,6 +22,7 @@ Toda nueva funcionalidad debe respetar la siguiente estructura:
     ├── router/
     ├── services/
     ├── stores/
+    ├── utils/
     └── views/
 
 ⚠️ Cada entidad (ej: Review, etc.) debe tener obligatoriamente:
