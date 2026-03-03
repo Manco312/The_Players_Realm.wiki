@@ -51,6 +51,7 @@ Toda nueva funcionalidad debe respetar la siguiente estructura:
 -   Nombres en inglés (clases, funciones, variables, archivos).
 -   Importaciones en orden alfabético.
 -   En la capa ViewModel, seccionar las importaciones, variables, etc (External Imports, Internal Imports, Variables, Reactive Variables, Selectors).
+-   Los objetos definirlos con const.
 
 ------------------------------------------------------------------------
 
