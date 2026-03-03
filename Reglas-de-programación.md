@@ -49,6 +49,7 @@ Toda nueva funcionalidad debe respetar la siguiente estructura:
 -   El código debe pasar Prettier antes de hacer commit.
 -   Todo push debe hacerse mediante Pull Request.
 -   Nombres en inglés (clases, funciones, variables, archivos).
+-   Importaciones en orden alfabético.
 
 ------------------------------------------------------------------------
 
