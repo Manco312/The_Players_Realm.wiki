@@ -1,5 +1,3 @@
-# Reglas de Programación -- The Players Realm (Vue + TypeScript)
-
 Este documento define las reglas esenciales de programación que deben
 cumplirse en el desarrollo del proyecto frontend en Vue.
 
