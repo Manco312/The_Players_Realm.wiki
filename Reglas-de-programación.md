@@ -123,14 +123,14 @@ Toda nueva funcionalidad debe respetar la siguiente estructura:
 
 # 📝 Estándares de Nombramiento
 
-  Elemento      Convención                  Ejemplo Correcto
-  ------------- --------------------------- ------------------
-  Clases        PascalCase                  BookService
-  Interfaces    PascalCase + Interface      BookInterface
-  DTOs          PascalCase + DTO            CreateBookDTO
-  Variables     camelCase                   selectedCategory
-  Funciones     camelCase                   getBooks
-  Componentes   PascalCase                  BookCard.vue
-  Rutas         snake_case o dot notation   books.create
-  Carpetas      lowercase                   services
-  Stores        camelCase + store           bookstore.ts
+| Elemento     | Convención                    | Ejemplo Correcto     |
+|--------------|--------------------------------|----------------------|
+| Clases       | PascalCase                    | `BookService`        |
+| Interfaces   | PascalCase + Interface        | `BookInterface`      |
+| DTOs         | PascalCase + DTO              | `CreateBookDTO`      |
+| Variables    | camelCase                     | `selectedCategory`   |
+| Funciones    | camelCase                     | `getBooks`           |
+| Componentes  | PascalCase                    | `BookCard.vue`       |
+| Rutas        | snake_case o dot notation     | `books.create`       |
+| Carpetas     | lowercase                     | `services`           |
+| Stores       | camelCase + store             | `bookstore.ts`       |
