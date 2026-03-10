@@ -68,8 +68,6 @@ Toda nueva funcionalidad debe respetar la siguiente estructura:
 # 📌 Reglas para Vistas
 
 -   Todas las vistas deben ser Single File Components (SFC).
--   Usar `<script setup lang="ts">`.
--   No usar Options API.
 -   Toda función debe estar tipada.
 -   No incluir lógica pesada (llevarla a services o stores).
 -   Las vistas deben usar Tailwind.
