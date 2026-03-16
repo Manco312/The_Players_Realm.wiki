@@ -14,16 +14,19 @@ y código profesional.
 
 Toda nueva funcionalidad debe respetar la siguiente estructura:
 
-    src/
-    ├── assets/
-    ├── components/
-    ├── dtos/
-    ├── interfaces/
-    ├── router/
-    ├── services/
-    ├── stores/
-    ├── utils/
-    └── views/
+src/
+├── assets/        # iconos, estilos
+├── components/    # componentes reutilizables
+├── constants/     # constantes globales (ej: COUNTRY_CODE_MAP)
+├── dtos/          # Data Transfer Objects
+├── interfaces/    # definiciones de tipos
+├── router/        # configuración de rutas
+├── seeders/       # datos de prueba
+├── services/      # lógica de negocio
+├── stores/        # estado global (Pinia)
+├── types/         # tipos personalizados
+├── utils/         # funciones auxiliares
+├── views/         # páginas principales
 
 ⚠️ Cada entidad (ej: Review, etc.) debe tener obligatoriamente:
 
