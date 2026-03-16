@@ -1,5 +1,3 @@
-# 🎮 The Player's Realm – Wiki
-
 Bienvenid@ a la documentación oficial de **The Player's Realm**, una aplicación web desarrollada con **Vue.js y TypeScript** que permite gestionar videojuegos, estudios desarrolladores y reseñas de usuarios.
 
 La plataforma ofrece funcionalidades como:
