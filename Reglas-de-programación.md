@@ -14,6 +14,7 @@ y código profesional.
 
 Toda nueva funcionalidad debe respetar la siguiente estructura:
 
+```
 src/
 ├── assets/        # iconos, estilos
 ├── components/    # componentes reutilizables
@@ -26,7 +27,8 @@ src/
 ├── stores/        # estado global (Pinia)
 ├── types/         # tipos personalizados
 ├── utils/         # funciones auxiliares
-├── views/         # páginas principales
+└── views/         # páginas principales
+```
 
 ⚠️ Cada entidad (ej: Review, etc.) debe tener obligatoriamente:
 
