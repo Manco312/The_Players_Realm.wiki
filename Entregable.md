@@ -4,7 +4,7 @@ Este documento presenta los elementos principales del entregable del proyecto **
 
 # 1. Logo del equipo
 
-<img width="1536" height="524" alt="image" src="https://github.com/user-attachments/assets/c42d9f29-2b9a-456d-90ae-c4c620e43def" />
+<img width="1536" height="624" alt="image" src="https://github.com/user-attachments/assets/c42d9f29-2b9a-456d-90ae-c4c620e43def" />
 
 ---
 
