@@ -62,7 +62,7 @@ El proyecto ofrece varios beneficios:
 
 # 3. Diagrama de clases
 
-<img width="731" height="792" alt="image" src="https://github.com/user-attachments/assets/c4cf83c1-404c-445e-a208-53d6861c895c" />
+<img width="713" height="782" alt="image" src="https://github.com/user-attachments/assets/fc448b79-519c-4c0e-8824-c5a91b37a109" />
 
 ---
 
