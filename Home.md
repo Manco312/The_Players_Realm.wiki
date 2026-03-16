@@ -26,6 +26,7 @@ En esta wiki encontrarás información detallada sobre el proyecto:
 - 📄 [Arquitectura del sistema](Arquitectura-del-Sistema)
 - 📄 [Modelo de datos](Modelo-de-Datos)
 - 📄 [Guía de uso de la aplicación](Guia-de-Uso)
+- 📄 [Pantallazos](https://github.com/Manco312/The_Players_Realm/wiki/Pantallazos)
 
 ---
 
