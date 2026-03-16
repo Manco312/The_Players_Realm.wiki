@@ -6,7 +6,7 @@ En esta sección se muestran algunas de las partes más importantes de **The Pla
 
 Esta sección permite visualizar todos los videojuegos disponibles en la plataforma junto con información básica como género, precio y estudio desarrollador.
 
-<img width="1861" height="913" alt="image" src="https://github.com/user-attachments/assets/d459f5c4-d20d-4e93-bb19-9823155f7a63" />
+<img width="1861" height="513" alt="image" src="https://github.com/user-attachments/assets/d459f5c4-d20d-4e93-bb19-9823155f7a63" />
 
 ---
 
