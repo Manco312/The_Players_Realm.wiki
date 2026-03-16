@@ -128,6 +128,12 @@ src/
 
 ------------------------------------------------------------------------
 
+# 📌 Manejo de Estado
+
+El estado global de la aplicación se maneja usando Pinia.
+
+------------------------------------------------------------------------
+
 # 📝 Estándares de Nombramiento
 
 | Elemento     | Convención                    | Ejemplo Correcto     |
