@@ -14,7 +14,7 @@ Esta sección permite visualizar todos los videojuegos disponibles en la platafo
 
 El mapa interactivo muestra la distribución geográfica de los estudios desarrolladores de videojuegos alrededor del mundo.
 
-<img width="1857" height="912" alt="image" src="https://github.com/user-attachments/assets/06657372-b821-4fef-9c77-ea282fd0e4d0" />
+<img width="1857" height="512" alt="image" src="https://github.com/user-attachments/assets/06657372-b821-4fef-9c77-ea282fd0e4d0" />
 
 ---
 
@@ -22,4 +22,4 @@ El mapa interactivo muestra la distribución geográfica de los estudios desarro
 
 Aquí se tienen los gráficos y estadísticas principales de la aplicación, referente a Videojuegos y Estudios.
 
-<img width="1857" height="923" alt="image" src="https://github.com/user-attachments/assets/70a53a61-c7ed-447f-8498-86cf45a2ff8b" />
+<img width="1857" height="523" alt="image" src="https://github.com/user-attachments/assets/70a53a61-c7ed-447f-8498-86cf45a2ff8b" />
