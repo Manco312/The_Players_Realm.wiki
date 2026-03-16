@@ -27,8 +27,6 @@ El sistema permite:
 * Crear reseñas y calificaciones para los videojuegos.
 * Analizar información de videojuegos mediante gráficos.
 
-El proyecto se enfoca principalmente en el **frontend de la aplicación**, implementando una interfaz interactiva que permita explorar la información de manera intuitiva.
-
 ## Actores involucrados
 
 ### Usuario
