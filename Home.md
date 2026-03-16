@@ -1,7 +1,37 @@
-Bienvenid@ a la documentación de The Player's Realm.
+# 🎮 The Player's Realm – Wiki
 
-Proyecto hecho por: Luciana Hoyos Pérez, Juan Pablo Padilla y Santiago Manco Maya.
+Bienvenid@ a la documentación oficial de **The Player's Realm**, una aplicación web desarrollada con **Vue.js y TypeScript** que permite gestionar videojuegos, estudios desarrolladores y reseñas de usuarios.
 
-Esta documentación está en español, pero el código será manejado inicialmente en el idioma inglés. Los documentos se manejarán en español por facilidad del equipo.
+La plataforma ofrece funcionalidades como:
+- Visualización de videojuegos y sus detalles.
+- Gestión de estudios desarrolladores.
+- Sistema de reseñas y calificaciones de videojuegos.
+- Visualización geoespacial de estudios en el mundo.
 
-Arquitecto (Entrega 1): Santiago Manco.
+---
+
+# 👥 Integrantes del proyecto
+
+- **Luciana Hoyos Pérez**
+- **Juan Pablo Padilla**
+- **Santiago Manco Maya**
+
+Arquitecto del sistema (Entrega 1):  
+**Santiago Manco Maya**
+
+---
+
+# 📚 Documentación
+
+En esta wiki encontrarás información detallada sobre el proyecto:
+
+- 📄 [Arquitectura del sistema](Arquitectura-del-Sistema)
+- 📄 [Modelo de datos](Modelo-de-Datos)
+- 📄 [Guía de uso de la aplicación](Guia-de-Uso)
+
+---
+
+# 🌎 Idioma del proyecto
+
+La documentación se encuentra escrita en **español** para facilitar la comunicación dentro del equipo.  
+El **código fuente del proyecto se encuentra en inglés**, siguiendo buenas prácticas de desarrollo.
