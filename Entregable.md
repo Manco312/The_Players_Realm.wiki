@@ -68,3 +68,4 @@ El proyecto ofrece varios beneficios:
 
 # 4. Diagrama de arquitectura
 
+<img width="2154" height="1634" alt="Diagrama Arq playersrealm (2)" src="https://github.com/user-attachments/assets/580f5a8d-9b81-4845-ae54-73b2a4e312a9" />
