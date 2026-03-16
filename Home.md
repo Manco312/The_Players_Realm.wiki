@@ -23,9 +23,9 @@ Arquitecto del sistema (Entrega 1):
 
 En esta wiki encontrarás información detallada sobre el proyecto:
 
-- 📄 [Arquitectura del sistema](Arquitectura-del-Sistema)
-- 📄 [Modelo de datos](Modelo-de-Datos)
-- 📄 [Guía de uso de la aplicación](Guia-de-Uso)
+- 📄 [Entregable](https://github.com/Manco312/The_Players_Realm/wiki/Entregable)
+- 📄 [Guía de Estilo de Programación](https://github.com/Manco312/The_Players_Realm/wiki/Guía-de-Estilo-de-Programación-con-Prettier-y-ESLint)
+- 📄 [Reglas de Programación](https://github.com/Manco312/The_Players_Realm/wiki/Reglas-de-programación)
 - 📄 [Pantallazos](https://github.com/Manco312/The_Players_Realm/wiki/Pantallazos)
 
 ---
