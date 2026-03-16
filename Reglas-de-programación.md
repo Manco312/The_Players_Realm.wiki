@@ -45,13 +45,11 @@ src/
 -   Todo el proyecto debe usar TypeScript.
 -   Todas las funciones deben definir tipo de parámetros y tipo de
     retorno.
--   Las funciones deben declararse con `function`, no usar `public`,
-    `private`, etc.
--   No usar `any` salvo justificación técnica documentada.
+-   Las funciones deben declararse con `function`.
 -   Toda variable de entorno debe estar en `.env`.
 -   No hardcodear URLs ni configuraciones.
 -   Usar imports con alias `@/`.
--   El código debe pasar Prettier antes de hacer commit.
+-   El código debe pasar Prettier y ESLint antes de hacer commit.
 -   Todo push debe hacerse mediante Pull Request.
 -   Nombres en inglés (clases, funciones, variables, archivos).
 -   Importaciones en orden alfabético.
@@ -93,12 +91,13 @@ src/
 -   Cada entidad debe tener su propia interface.
 -   Todas las propiedades deben estar tipadas.
 -   No incluir lógica dentro de interfaces.
+-   Respetar el diagrama de clases previamente realizado.
 
 ------------------------------------------------------------------------
 
 # 📌 Reglas para DTOs
 
--   Definir estructura para creación o actualización.
+-   Definir estructura para creación (para update se puede usar Partial de la interface).
 -   Deben ser estrictamente tipados.
 
 ------------------------------------------------------------------------
@@ -108,6 +107,8 @@ src/
 -   Métodos siempre tipados.
 -   No manipular el DOM.
 -   Retornos explícitos.
+-   Tener relación con el nombre del Service (UserService.ts debe encargarse de funciones referentes a User).
+-   Deben tener formato de Clase.
 
 ------------------------------------------------------------------------
 
@@ -144,6 +145,11 @@ El estado global de la aplicación se maneja usando Pinia.
 | Variables    | camelCase                     | `selectedCategory`   |
 | Funciones    | camelCase                     | `getBooks`           |
 | Componentes  | PascalCase                    | `BookCard.vue`       |
-| Rutas        | snake_case o dot notation     | `books.create`       |
 | Carpetas     | lowercase                     | `services`           |
 | Stores       | camelCase + store             | `bookstore.ts`       |
+| Services     | PascalCase + Service          | `VideogameService.ts` |
+| Views        | PascalCase + View             | `StudiosMapView.vue`  |
+| Seeders      | camelCase + seeder           | `videogameseeder.ts`  |
+| Types        | PascalCase                   | `ChartData`           |
+| Constants    | UPPER_SNAKE_CASE             | `COUNTRY_CODE_MAP`    |
+| Stores (use) | camelCase + Store            | `useVideogameStore`   |
