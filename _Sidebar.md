@@ -1,0 +1,7 @@
+## 📚 Navegación
+
+- [Home](https://github.com/Manco312/The_Players_Realm/wiki)
+- [Entregable](https://github.com/Manco312/The_Players_Realm/wiki/Entregable)
+- [Guía de Estilo de Programación](https://github.com/Manco312/The_Players_Realm/wiki/Guía-de-Estilo-de-Programación-con-Prettier-y-ESLint)
+- [Reglas de programación](https://github.com/Manco312/The_Players_Realm/wiki/Reglas-de-programación)
+- [Pantallazos](https://github.com/Manco312/The_Players_Realm/wiki/Pantallazos)
