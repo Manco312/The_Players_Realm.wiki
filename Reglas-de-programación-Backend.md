@@ -2,7 +2,7 @@ Este documento define las reglas esenciales de programación que deben
 cumplirse en el desarrollo del proyecto backend en NestJS.
 
 Si alguien realiza un *push* que no siga estas reglas (o la guía de
-estilo con Prettier), deberá ser remitido inmediatamente a esta
+estilo), deberá ser remitido inmediatamente a esta
 documentación.
 
 El objetivo es mantener consistencia, tipado fuerte, arquitectura clara
