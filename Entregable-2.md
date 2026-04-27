@@ -1,4 +1,5 @@
 # Diagrama de clases
+<img width="713" height="782" alt="image" src="https://github.com/user-attachments/assets/fc448b79-519c-4c0e-8824-c5a91b37a109" />
 
 ***
 # Diagrama de Arquitectura (General)
