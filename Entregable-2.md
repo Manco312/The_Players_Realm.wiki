@@ -5,7 +5,7 @@
 
 ***
 # Diagrama de Arquitectura (Frontend)
-<img width="2154" height="858" alt="Diagrama Arq playersrealm (3)" src="https://github.com/user-attachments/assets/61603ac7-b8a6-43e8-8266-a1c51e143bae" />
+<img width="2154" height="758" alt="Diagrama Arq playersrealm (3)" src="https://github.com/user-attachments/assets/61603ac7-b8a6-43e8-8266-a1c51e143bae" />
 
 
 ***
