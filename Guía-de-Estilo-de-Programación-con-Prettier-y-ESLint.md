@@ -27,16 +27,6 @@ Una vez dentro de la carpeta del proyecto, ejecutar los comandos correspondiente
 
 # 🎨 Frontend — Vue + TypeScript
 
-## Instalación
-
-Dentro de la carpeta `frontend/`, ejecutar:
-
-```bash
-npm install --save-dev prettier eslint eslint-plugin-vue @vue/eslint-config-typescript eslint-config-prettier eslint-plugin-prettier
-```
-
----
-
 ## Configuración de Prettier
 
 Archivo `.prettierrc` en la raíz del frontend:
@@ -144,16 +134,6 @@ export default {
 ---
 
 # ⚙️ Backend — NestJS + TypeScript
-
-## Instalación
-
-Las herramientas ya vienen incluidas al crear un proyecto con NestJS CLI. Si es necesario instalarlas manualmente, ejecutar desde `backend/`:
-
-```bash
-npm install --save-dev prettier eslint eslint-config-prettier eslint-plugin-prettier typescript-eslint
-```
-
----
 
 ## Configuración de Prettier
 
@@ -270,21 +250,10 @@ export class UsersService {
 
 ---
 
-# 📋 Resumen de comandos
-
-| Acción                        | Frontend (`cd frontend`)    | Backend (`cd backend`) |
-|-------------------------------|-----------------------------|------------------------|
-| Formatear con Prettier        | `npm run format`            | `npm run format`       |
-| Verificar formato             | `npm run format --check`    | —                      |
-| Ejecutar ESLint               | `npm run lint:eslint`       | `npm run lint`         |
-| ESLint con autocorrección     | —                           | `npm run lint` (incluido) |
-
----
-
 # ⚠️ Antes de cada commit
 
 1. Ubicarse en la carpeta del proyecto modificado (`frontend/` o `backend/`).
 2. Ejecutar Prettier: `npm run format`
 3. Ejecutar ESLint: `npm run lint` (backend) o `npm run lint:eslint` (frontend)
 4. Corregir cualquier error reportado.
-5. Solo entonces hacer el commit y abrir el Pull Request.
+5. Solo entonces hacer el commit.
