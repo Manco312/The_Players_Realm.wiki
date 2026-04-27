@@ -45,10 +45,8 @@ src/
 
 -   Todo el proyecto debe usar TypeScript.
 -   Todas las funciones y métodos deben definir tipo de parámetros y tipo de retorno.
--   Toda variable de entorno debe estar en `.env`.
 -   No hardcodear URLs, secrets ni configuraciones.
 -   El código debe pasar Prettier y ESLint antes de hacer commit.
--   Todo push debe hacerse mediante Pull Request.
 -   Nombres en inglés (clases, funciones, variables, archivos).
 -   Los archivos se nombran en `kebab-case` (ej: `create-user.dto.ts`).
 -   Las importaciones se agrupan en bloques: primero externas (librerías), luego internas (del proyecto), separadas por un comentario o línea en blanco.
