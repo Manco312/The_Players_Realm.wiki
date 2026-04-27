@@ -10,3 +10,4 @@
 
 ***
 # Diagrama de Arquitectura (Backend)
+<img width="2161" height="758" alt="Diagrama Arq backend players" src="https://github.com/user-attachments/assets/d72a2bd3-809b-43f7-b276-4bdfa1f6c008" />
