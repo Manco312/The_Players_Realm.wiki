@@ -3,7 +3,7 @@
 
 ***
 # Diagrama de Arquitectura (General)
-<img width="2161" height="803" alt="Diagrama Arq full players" src="https://github.com/user-attachments/assets/0dbcbf8a-abf4-4598-a602-0a883980c307" />
+<img width="2161" height="803" alt="Diagrama Arq full players" src="https://github.com/user-attachments/assets/0fffe60c-31f2-4266-bef0-c00870b94a0c" />
 
 ***
 # Diagrama de Arquitectura (Frontend)
